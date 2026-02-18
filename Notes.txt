@@ -1,0 +1,23 @@
+Git: Version control System is a tool that helps to track changes in code. Git is version control system that is used for    tracking history and collaborate.
+
+GitHub: Website that allow developers to store and manage their code using Git.
+
+Some terms:
+1. Repo: Just a folder where Git tracks your project.
+2. commit: A saved snapshot of your changes in Git. It records what changed and why (with a message).
+3. Branch: A separate line of development in Git. It allows you to work on different features or bug fixes without affecting the main codebase.
+4. Merge: The process of combining changes from one branch into another. It is used to integrate new features or bug fixes into the main codebase.
+5. Local repo → code on your computer.    Remote repo → code on GitHub (cloud).
+
+Basic Git commands:
+1. git init — Create a new Git repository in your project folder.
+2. git clone — Get Project From Internet  | ex:   git clone https://github.com/user/project.git
+3. git checkout -b branch-name — Create Your Own Workspace  | ex: git checkout -b feature-branch
+4. git status — tells everything about the current state of your repo. It shows which files are staged, unstaged, or untracked.
+5. git add . — Stage all changes for commit.  | ex: git add file.txt (to stage a specific file) , git add . (for all changes to be staged)
+6. git commit -m "message" — Save your changes with a descriptive message.  | ex: git commit -m "Add new feature"
+7. git push -u origin branch-name — Upload your changes to GitHub.  | ex: git push origin feature-branch
+8. git pull origin branch-name — Get the latest changes from GitHub.  | ex: git pull origin main
+9. git merge branch-name — Merge changes from one branch into another.  | ex: git merge feature-branch (to merge feature-branch into the current branch)
+
+note: Clone = “Give me the project.” | Pull = “Give me the updates.”
