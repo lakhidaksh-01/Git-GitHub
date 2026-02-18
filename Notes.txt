@@ -16,8 +16,19 @@ Basic Git commands:
 4. git status — tells everything about the current state of your repo. It shows which files are staged, unstaged, or untracked.
 5. git add . — Stage all changes for commit.  | ex: git add file.txt (to stage a specific file) , git add . (for all changes to be staged)
 6. git commit -m "message" — Save your changes with a descriptive message.  | ex: git commit -m "Add new feature"
-7. git push -u origin branch-name — Upload your changes to GitHub.  | ex: git push origin feature-branch
-8. git pull origin branch-name — Get the latest changes from GitHub.  | ex: git pull origin main
-9. git merge branch-name — Merge changes from one branch into another.  | ex: git merge feature-branch (to merge feature-branch into the current branch)
+7. git remote add origin -- Link your local repo to a remote repository on GitHub.  | ex: git remote add origin https://github.com/user/project.git
+8. git push -u origin branch-name — Upload your changes to GitHub.  | ex: git push origin feature-branch
+9. git pull origin branch-name — Get the latest changes from GitHub.  | ex: git pull origin main
+10. git merge branch-name — Merge changes from one branch into another.  | ex: git merge feature-branch (to merge feature-branch into the current branch)
 
 note: Clone = “Give me the project.” | Pull = “Give me the updates.”
+
+
+
+Complete Command Flow:
+
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin <repo-url>
+git push -u origin main
